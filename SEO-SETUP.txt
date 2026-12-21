@@ -1,0 +1,19 @@
+SEO NOTES FOR LAUNCH
+====================
+Included:
+- Descriptive page title and meta description
+- Relevant search terms in the meta keywords field
+- Open Graph and Twitter summary metadata
+- Local business structured data (Schema.org)
+- Semantic headings, image alt text and crawlable navigation
+- robots.txt
+
+Before publishing:
+1. Replace/add the canonical URL and social sharing image after the final domain is known.
+2. Create sitemap.xml using the final domain and submit it in Google Search Console.
+3. Verify the business name, phone, email and address in the structured data.
+4. Add real, unique product and service pages with original copy and photos.
+5. Configure a server-side enquiry form if submissions should be stored rather than opened in the visitor's email app.
+
+SEO rankings cannot be guaranteed by metadata alone. They also depend on site performance,
+useful content, backlinks, indexing and ongoing maintenance.
